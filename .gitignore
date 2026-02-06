@@ -1,0 +1,14 @@
+# Ignore distribution and packages
+dist/
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node / logs
+node_modules/
+*.log
+
+# Editor
+.vscode/
